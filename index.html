@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>GUB.Stranger — Anonymous Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header><a class="brand" href="/">GUB<span>.</span>Stranger</a><span class="tag">NO SIGN-UP</span></header>
+    <section id="home" class="hero panel">
+      <div class="orb">G</div>
+      <p class="eyebrow">A NEW CONVERSATION STARTS HERE</p>
+      <h1>Meet someone.<br><span>Stay anonymous.</span></h1>
+      <p class="sub">A simple place for respectful, random conversations. No profile and no account needed.</p>
+      <button id="start" class="primary">Start chatting <b>→</b></button>
+      <p class="micro">Text chat · Random matching · Leave anytime</p>
+    </section>
+
+    <section id="chat" class="panel chat hidden">
+      <div class="chathead">
+        <div><div class="status"><i></i><span id="status">Connecting…</span></div><strong>Anonymous conversation</strong></div>
+        <span class="avatar">?</span>
+      </div>
+      <div id="messages" class="messages">
+        <div class="system">Be respectful. Never share your real name, address, school, phone number or private photos.</div>
+      </div>
+      <div id="notice" class="notice" aria-live="polite"></div>
+      <form id="sendForm" class="composer">
+        <input id="messageInput" maxlength="500" placeholder="Write a message…" autocomplete="off" disabled>
+        <button id="send" class="primary small" disabled>Send</button>
+      </form>
+      <div class="actions">
+        <button id="next" class="secondary">Next stranger</button>
+        <button id="report" class="quiet">Report</button>
+        <button id="leave" class="quiet">Leave</button>
+      </div>
+    </section>
+    <footer><p>GUB.Stranger is an independent project, not an official Green University service.</p><p><a href="#" id="safetyLink">Safety guidelines</a> · Be kind. Protect your privacy.</p></footer>
+  </main>
+  <dialog id="safety">
+    <h2>Stay safe while chatting</h2>
+    <ul>
+      <li>Do not share identifying or contact information.</li>
+      <li>Do not send private photos or click links from strangers.</li>
+      <li>End the chat and report anyone who pressures, threatens or harasses you.</li>
+      <li>Do not arrange to meet someone you first met here.</li>
+    </ul>
+    <button id="closeSafety" class="primary">I understand</button>
+  </dialog>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
